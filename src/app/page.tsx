@@ -103,7 +103,7 @@ export default function LandingPage() {
           href: "#",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/view-robotic-vacuum-cleaner-flat-surface_23-2151736796.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/view-robotic-vacuum-cleaner-flat-surface_23-2151736796.jpg?_wi=1"
       imageAlt="AI video generation studio dashboard"
       mediaAnimation="slide-up"
       avatars={[
@@ -202,7 +202,7 @@ export default function LandingPage() {
           price: "AI-Powered",
           rating: 5,
           reviewCount: "1.2M",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-content-creator-using-cellphone-film-room-tour-subscribers_482257-118706.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-content-creator-using-cellphone-film-room-tour-subscribers_482257-118706.jpg?_wi=1",
           imageAlt: "AI generated YouTube Shorts",
         },
         {
@@ -232,7 +232,7 @@ export default function LandingPage() {
           price: "AI-Powered",
           rating: 5,
           reviewCount: "500K",
-          imageSrc: "http://img.b2bpic.net/free-photo/girl-virtual-reality-glasses-created-with-help-generative-ai-technology_185193-161835.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/girl-virtual-reality-glasses-created-with-help-generative-ai-technology_185193-161835.jpg?_wi=1",
           imageAlt: "AI generated Product Advertisements",
         },
         {
@@ -583,7 +583,7 @@ export default function LandingPage() {
             text: "Choose Creator",
             href: "#",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/view-robotic-vacuum-cleaner-flat-surface_23-2151736796.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/view-robotic-vacuum-cleaner-flat-surface_23-2151736796.jpg?_wi=2",
           imageAlt: "abstract network globe glowing",
         },
         {
@@ -602,7 +602,7 @@ export default function LandingPage() {
             text: "Go Pro",
             href: "#",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/young-content-creator-using-cellphone-film-room-tour-subscribers_482257-118706.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-content-creator-using-cellphone-film-room-tour-subscribers_482257-118706.jpg?_wi=2",
           imageAlt: "abstract network globe glowing",
         },
         {
@@ -621,7 +621,7 @@ export default function LandingPage() {
             text: "Contact Sales",
             href: "#",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/girl-virtual-reality-glasses-created-with-help-generative-ai-technology_185193-161835.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/girl-virtual-reality-glasses-created-with-help-generative-ai-technology_185193-161835.jpg?_wi=2",
           imageAlt: "abstract network globe glowing",
         },
       ]}
