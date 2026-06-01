@@ -49,7 +49,7 @@ export default function LandingPage() {
       ]}
       brandName="ViralAI Studio"
       button={{
-        text: "Generate Free Video",        href: "#dashboard"}}
+        text: "Generate Free Video",        href: "dashboard"}}
     />
   </div>
 
@@ -72,7 +72,7 @@ export default function LandingPage() {
       tagIcon={Sparkles}
       buttons={[
         {
-          text: "Generate Free Video",          href: "#dashboard"},
+          text: "Generate Free Video",          href: "dashboard"},
         {
           text: "Watch Demo",          href: "#"},
       ]}
@@ -94,21 +94,21 @@ export default function LandingPage() {
       avatarText="Join 100K+ Viral Creators"
       marqueeItems={[
         {
-          type: "text-icon",          text: "Text to Video",          icon: MessageSquare,
+          type: "text-icon",          text: "Text to Video",          icon: MessageSquare
         },
         {
-          type: "text-icon",          text: "AI Avatars",          icon: User,
+          type: "text-icon",          text: "AI Avatars",          icon: User
         },
         {
           type: "text",          text: "Script Generation"},
         {
-          type: "text-icon",          text: "4K Export",          icon: Film,
+          type: "text-icon",          text: "4K Export",          icon: Film
         },
         {
           type: "text",          text: "Global Translation"},
         {
-          type: "text-icon",          text: "Custom Soundtracks",          icon: Music,
-        },
+          type: "text-icon",          text: "Custom Soundtracks",          icon: Music
+        }
       ]}
       marqueeSpeed={40}
     />
@@ -198,7 +198,7 @@ export default function LandingPage() {
         {
           id: "approve-content",          title: "Content Version Approval",          tags: [
             "Controlled",            "Streamlined"],
-          imageSrc: "http://img.b2bpic.net/free-photo/copy-space-cinema-equipment_23-2148470228.jpg",          imageAlt: "Version control and approval workflow"},
+          imageSrc: "http://img.b2bpic.net/free-photo/copy-space-cinema-equipment_23-2148470228.jpg",          imageAlt: "Version control and approval workflow"}
       ]}
       title="Collaborate & Create: The AI Workspace"
       description="Bring your team together to craft viral videos. Our collaborative workspace streamlines your production pipeline from concept to final approval."
@@ -222,7 +222,7 @@ export default function LandingPage() {
         {
           id: "creator-5",          name: "Ben Carter",          handle: "@StoryWeaverAI",          testimonial: "Finally, a platform that empowers my storytelling. The quality is unmatched, and the community support is fantastic.",          imageSrc: "http://img.b2bpic.net/free-photo/smiley-teacher-with-headphones-holding-online-class-from-home_23-2148680483.jpg",          imageAlt: "Ben Carter, AI storyteller"},
         {
-          id: "creator-6",          name: "Evelyn Reed",          handle: "@VisualMaven",          testimonial: "Earning commissions on my templates has been a great bonus. ViralAI Studio is truly a platform for creators by creators.",          imageSrc: "http://img.b2bpic.net/free-photo/front-view-handsome-male-smiling_23-2148729639.jpg",          imageAlt: "Evelyn Reed, visual artist"},
+          id: "creator-6",          name: "Evelyn Reed",          handle: "@VisualMaven",          testimonial: "Earning commissions on my templates has been a great bonus. ViralAI Studio is truly a platform for creators by creators.",          imageSrc: "http://img.b2bpic.net/free-photo/front-view-handsome-male-smiling_23-2148729639.jpg",          alt: "Evelyn Reed, visual artist"}
       ]}
       title="Join a Thriving Creator Community"
       description="Connect with fellow AI artists, share your masterpieces, discover trending templates, and rise to the top of the leaderboard!"
@@ -255,7 +255,7 @@ export default function LandingPage() {
           reviewCount: "700",          imageSrc: "http://img.b2bpic.net/free-photo/cyber-monday-deals-end-tonight_23-2152027046.jpg",          imageAlt: "Product Launch video template"},
         {
           id: "template-seasonal",          brand: "Events",          name: "Seasonal Greetings",          price: "$7.99",          rating: 5,
-          reviewCount: "600",          imageSrc: "http://img.b2bpic.net/free-photo/tablet-silver-wreath-table_23-2147955756.jpg",          imageAlt: "Seasonal Greetings video template"},
+          reviewCount: "600",          imageSrc: "http://img.b2bpic.net/free-photo/tablet-silver-wreath-table_23-2147955756.jpg",          imageAlt: "Seasonal Greetings video template"}
       ]}
       title="Explore Our AI Templates Marketplace"
       description="Unlock endless creativity with a vast library of AI-generated video templates. Customize, sell, and discover the next viral trend."
@@ -270,23 +270,23 @@ export default function LandingPage() {
       useInvertedBackground={false}
       metrics={[
         {
-          id: "text-to-video",          value: "Text-to-Video",          title: "Generate videos from simple prompts.",          description: "Transform text, scripts, or ideas into compelling video content instantly.",          icon: MessageSquare,
+          id: "text-to-video",          value: "Text-to-Video",          title: "Generate videos from simple prompts.",          description: "Transform text, scripts, or ideas into compelling video content instantly.",          icon: MessageSquare
         },
         {
-          id: "ai-avatars",          value: "AI Avatars",          title: "Choose from diverse AI presenters.",          description: "Select from a library of realistic or stylized AI avatars to host your videos.",          icon: User,
+          id: "ai-avatars",          value: "AI Avatars",          title: "Choose from diverse AI presenters.",          description: "Select from a library of realistic or stylized AI avatars to host your videos.",          icon: User
         },
         {
-          id: "ai-script-writer",          value: "AI Script Writer",          title: "Auto-generate engaging scripts.",          description: "Let AI craft persuasive and creative scripts tailored to your video's purpose.",          icon: Feather,
+          id: "ai-script-writer",          value: "AI Script Writer",          title: "Auto-generate engaging scripts.",          description: "Let AI craft persuasive and creative scripts tailored to your video's purpose.",          icon: Feather
         },
         {
-          id: "background-remover",          value: "AI Background Remover",          title: "Seamlessly change video backgrounds.",          description: "Instantly remove or replace backgrounds for a polished, professional look.",          icon: Edit,
+          id: "background-remover",          value: "AI Background Remover",          title: "Seamlessly change video backgrounds.",          description: "Instantly remove or replace backgrounds for a polished, professional look.",          icon: Edit
         },
         {
-          id: "ai-translation",          value: "AI Translation & Dubbing",          title: "Reach a global audience easily.",          description: "Translate and dub your videos into multiple languages with AI accuracy.",          icon: Globe,
+          id: "ai-translation",          value: "AI Translation & Dubbing",          title: "Reach a global audience easily.",          description: "Translate and dub your videos into multiple languages with AI accuracy.",          icon: Globe
         },
         {
-          id: "ai-music",          value: "AI Music Generation",          title: "Create unique soundtracks.",          description: "Generate original, royalty-free music that perfectly matches your video's mood.",          icon: Music,
-        },
+          id: "ai-music",          value: "AI Music Generation",          title: "Create unique soundtracks.",          description: "Generate original, royalty-free music that perfectly matches your video's mood.",          icon: Music
+        }
       ]}
       title="Powerful AI Features to Unleash Your Creativity"
       description="From text to stunning visuals, our advanced AI tools automate every step of video production, making professional content accessible to everyone."
@@ -303,26 +303,26 @@ export default function LandingPage() {
           id: "starter",          title: "Starter",          price: "$29",          period: "/month",          features: [
             "50 Monthly Credits",            "720p Export",            "Standard AI Voices",            "Basic Support"],
           button: {
-            text: "Start Free Trial",            href: "#pricing"},
+            text: "Start Free Trial",            href: "pricing"},
           imageSrc: "http://img.b2bpic.net/free-vector/abstract-modern-technology-with-sphere-glowing-particles_1048-12742.jpg",          imageAlt: "abstract network globe glowing"},
         {
           id: "creator",          title: "Creator",          price: "$59",          period: "/month",          features: [
             "200 Monthly Credits",            "1080p Export",            "Premium AI Voices",            "Priority Support",            "Community Access"],
           button: {
-            text: "Choose Creator",            href: "#pricing"},
+            text: "Choose Creator",            href: "pricing"},
           imageSrc: "http://img.b2bpic.net/free-photo/view-robotic-vacuum-cleaner-flat-surface_23-2151736796.jpg?_wi=2",          imageAlt: "abstract network globe glowing"},
         {
           id: "pro",          title: "Pro",          price: "$129",          period: "/month",          features: [
             "1000 Monthly Credits",            "4K Export",            "Team Collaboration (5 seats)",            "Priority Rendering",            "Brand Customization"],
           button: {
-            text: "Go Pro",            href: "#pricing"},
+            text: "Go Pro",            href: "pricing"},
           imageSrc: "http://img.b2bpic.net/free-photo/young-content-creator-using-cellphone-film-room-tour-subscribers_482257-118706.jpg?_wi=2",          imageAlt: "abstract network globe glowing"},
         {
           id: "enterprise",          title: "Enterprise",          price: "Custom",          period: "",          features: [
             "Unlimited Workspaces",            "Dedicated Account Manager",            "Custom API Access",            "White-Label Options",            "Advanced Security"],
           button: {
-            text: "Contact Sales",            href: "#trust-security"},
-          imageSrc: "http://img.b2bpic.net/free-photo/girl-virtual-reality-glasses-created-with-help-generative-ai-technology_185193-161835.jpg?_wi=2",          imageAlt: "abstract network globe glowing"},
+            text: "Contact Sales",            href: "trust-security"},
+          imageSrc: "http://img.b2bpic.net/free-photo/girl-virtual-reality-glasses-created-with-help-generative-ai-technology_185193-161835.jpg?_wi=2",          imageAlt: "abstract network globe glowing"}
       ]}
       title="Flexible Plans for Every Creator"
       description="Choose the perfect subscription to match your creative needs and scale your video production with ViralAI Studio."
@@ -341,7 +341,7 @@ export default function LandingPage() {
         {
           id: "copyright",          title: "What about content copyright?",          content: "ViralAI Studio includes integrated copyright detection and content moderation tools to help ensure the originality and compliance of your AI-generated videos."},
         {
-          id: "user-verification",          title: "Is there user verification?",          content: "We employ user verification processes to maintain a safe and trustworthy community, preventing misuse and promoting responsible content creation."},
+          id: "user-verification",          title: "Is there user verification?",          content: "We employ user verification processes to maintain a safe and trustworthy community, preventing misuse and promoting responsible content creation."}
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/cybersecurity-concept-secure-data-transfer_23-2152001135.jpg"
       imageAlt="Digital security shield"
@@ -359,51 +359,51 @@ export default function LandingPage() {
         {
           title: "Product",          items: [
             {
-              label: "Dashboard",              href: "#dashboard"},
+              label: "Dashboard",              href: "dashboard"},
             {
-              label: "Features",              href: "#features"},
+              label: "Features",              href: "features"},
             {
-              label: "Templates",              href: "#templates"},
+              label: "Templates",              href: "templates"},
             {
-              label: "Pricing",              href: "#pricing"},
-          ],
+              label: "Pricing",              href: "pricing"}
+          ]
         },
         {
           title: "Company",          items: [
             {
-              label: "About Us",              href: "#dashboard"},
+              label: "About Us",              href: "dashboard"},
             {
               label: "Careers",              href: "#"},
             {
               label: "Blog",              href: "#"},
             {
-              label: "Contact",              href: "#trust-security"},
-          ],
+              label: "Contact",              href: "trust-security"}
+          ]
         },
         {
           title: "Resources",          items: [
             {
-              label: "Community",              href: "#community"},
+              label: "Community",              href: "community"},
             {
-              label: "Support",              href: "#trust-security"},
+              label: "Support",              href: "trust-security"},
             {
               label: "API Docs",              href: "#"},
             {
-              label: "Help Center",              href: "#trust-security"},
-          ],
+              label: "Help Center",              href: "trust-security"}
+          ]
         },
         {
           title: "Legal",          items: [
             {
-              label: "Privacy Policy",              href: "#trust-security"},
+              label: "Privacy Policy",              href: "trust-security"},
             {
-              label: "Terms of Service",              href: "#trust-security"},
+              label: "Terms of Service",              href: "trust-security"},
             {
-              label: "Cookie Policy",              href: "#trust-security"},
+              label: "Cookie Policy",              href: "trust-security"},
             {
-              label: "GDPR Compliance",              href: "#trust-security"},
-          ],
-        },
+              label: "GDPR Compliance",              href: "trust-security"}
+          ]
+        }
       ]}
       bottomLeftText="© 2024 ViralAI Studio. All rights reserved."
       bottomRightText="Built with passion, powered by AI."
