@@ -222,7 +222,7 @@ export default function LandingPage() {
         {
           id: "creator-5",          name: "Ben Carter",          handle: "@StoryWeaverAI",          testimonial: "Finally, a platform that empowers my storytelling. The quality is unmatched, and the community support is fantastic.",          imageSrc: "http://img.b2bpic.net/free-photo/smiley-teacher-with-headphones-holding-online-class-from-home_23-2148680483.jpg",          imageAlt: "Ben Carter, AI storyteller"},
         {
-          id: "creator-6",          name: "Evelyn Reed",          handle: "@VisualMaven",          testimonial: "Earning commissions on my templates has been a great bonus. ViralAI Studio is truly a platform for creators by creators.",          imageSrc: "http://img.b2bpic.net/free-photo/front-view-handsome-male-smiling_23-2148729639.jpg",          alt: "Evelyn Reed, visual artist"}
+          id: "creator-6",          name: "Evelyn Reed",          handle: "@VisualMaven",          testimonial: "Earning commissions on my templates has been a great bonus. ViralAI Studio is truly a platform for creators by creators.",          imageSrc: "http://img.b2bpic.net/free-photo/front-view-handsome-male-smiling_23-2148729639.jpg",          imageAlt: "Evelyn Reed, visual artist"}
       ]}
       title="Join a Thriving Creator Community"
       description="Connect with fellow AI artists, share your masterpieces, discover trending templates, and rise to the top of the leaderboard!"
